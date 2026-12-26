@@ -92,9 +92,9 @@ Passionate about software architecture, clean code, performance optimization, an
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rsmanju/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-24292E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_WEBSITE_URL)
+<!-- [![Portfolio](https://img.shields.io/badge/Portfolio-24292E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://YOUR_WEBSITE_URL) -->
 
 ---
 
